@@ -26,8 +26,10 @@ A fim de avaliar o desempenho histórico das turmas ministradas pelo CIC
 
 
 ## Responsabilidades
-Front-end(Pablo)
-Back-end(Lucas, Pedro)
+
+- Front-end (Pablo)
+- Back-end (Lucas, Pedro)
+
 
 
 
